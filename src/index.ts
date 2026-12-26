@@ -25,6 +25,13 @@ const app = new App({
     }
   });
 
+  // when pink mentioned
+  app.message(/\bpink\b/i, async ({ message, say }) => {
+    if (message.subtype === undefined) {
+      await say("pinkie pie?? is that you??");
+    }
+  });
+
   // reply when keyword mentioned
   app.message(/\b(cake|party|pie)\b/i, async ({ message, say }) => {
     if (message.subtype === undefined) {
