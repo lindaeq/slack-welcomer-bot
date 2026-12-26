@@ -1,17 +1,23 @@
-# pinkie pie slack bot
-a slack welcomer and party bot built using typescript and `@slack/bolt`.
+# pinkie pie slack bot 💗
+a slack welcomer and party bot built using typescript and `@slack/bolt`, deployed on vercel!
 
 - greets new users with `hiya <@user>! 💗` when they join the configured channel
 - auto-reacts with a pink heart to every message
 - keyword replies
-  * custom bot replies whenever **pink** is mentioned, and phrase whenever **cake**, **party**, or **pie** is mentioned.
+  * custom bot replies whenever **pink** is mentioned, and a fun party phrase whenever **cake**, **party**, or **pie** is mentioned!
 
 ## prerequisites
-* [Node.js](https://nodejs.org) [0.1.4]
-* [ngrok](https://ngrok.com) (for local testing) [0.1.8]
-* A Slack App installed in your workspace with Bot Token Scopes (`channels:history`, `chat:write`, `reactions:write`) and Event Subscriptions enabled (`member_joined_channel`, `message.channels`) [0.1.1, 0.1.3].
+* [node.js](https://nodejs.org) [0.1.80]
+* a [vercel](https://vercel.com) account
+* a slack app installed in your workspace with bot token scopes (`channels:history`, `chat:write`, `reactions:write`) and event subscriptions enabled (`member_joined_channel`, `message.channels`)
 
-## setup!
-1. **install dependencies**
-   ```bash
-   npm install
+## deployment (vercel)
+1. **push & import**
+   push your code to github and import the repo into [vercel](https://vercel.com)
+
+2. **add environment variables**
+   in your vercel project settings, add:
+   ```env
+   SLACK_BOT_TOKEN=xoxb-bot-token
+   SLACK_SIGNING_SECRET=signing-secret
+   CHANNEL_ID=channel-id
